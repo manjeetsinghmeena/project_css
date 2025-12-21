@@ -64,11 +64,14 @@ h5.number{
     flex-direction: column;
 }
 .valid-date{
-    display:inline-flex;
-    flex-direction: column;
-    align-items: flex-end;
+ display:inline-flex;
+    flex-direction: row;
+    margin-top: 25px;
+    justify-content: space-between;
+    align-items: baseline;
 }
-.details{
-    display:flex;
-    flex-direction: column;
+.valid{
+    margin-left: 147px;
+    justify-content: space-between;
 }
+  
